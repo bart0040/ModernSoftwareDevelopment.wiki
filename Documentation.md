@@ -1,4 +1,6 @@
-# elicitation plan
+# Elicitation plan
 ![elicitation plan](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/elicitation_plan.png)
-# risks elicitation plan
+# Risks elicitation plan
 ![risks elicitation plan](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/risico_plan.png)
+# Wireflow van het tweede gesprek
+![wireflow](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/wireflow.png)
