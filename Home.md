@@ -8,9 +8,9 @@ Bestanden die niet te vinden zijn en bestanden dubbel maken, dit zijn grote prob
 De developers van dit project zijn:
 - Justin Saaman - [JQSaaman](https://github.com/JQSaaman)
 - Kees Joziasse - [KeesJoziasse](https://github.com/KeesJoziasse)
-- Luc van Westen - github/Lucvanwesten2003
-- Robin van Langevelde - github/RobinvLa
-- Jaap-Jan Bart - github/bart0040
+- Luc van Westen - [Lucvanwesten2003](https://github.com/Lucvanwesten2003)
+- Robin van Langevelde - [RobinvLa](https://github.com/RobinvLa)
+- Jaap-Jan Bart - [bart0040](https://github.com/bart0040)
 
 
 
