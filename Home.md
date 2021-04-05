@@ -6,10 +6,10 @@ In deze wiki kun je alle informatie vinden met betrekking tot het Project.
 ## Inleiding
 Bestanden die niet te vinden zijn en bestanden dubbel maken, dit zijn grote problemen bij de bestanden van Healthy Region. Het doel van dit project is dat wij dat gaan oplossen.
 De developers van dit project zijn:
-- Justin Saaman - github/
-- Kees Joziasse - github/
-- Luc van Westen - github/
-- Robin van Langevelde - github/
+- Justin Saaman - github/JQSaaman
+- Kees Joziasse - github/KeesJoziasse
+- Luc van Westen - github/Lucvanwesten2003
+- Robin van Langevelde - github/RobinvLa
 - Jaap-Jan Bart - github/bart0040
 
 
