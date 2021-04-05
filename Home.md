@@ -12,7 +12,7 @@ De developers van dit project zijn:
 - Robin van Langevelde - [RobinvLa](https://github.com/RobinvLa)
 - Jaap-Jan Bart - [bart0040](https://github.com/bart0040)
 
-Het project wordt begeleid door de opleiding ICT van Hogeschool Zeeland [HZ-HBO-ICT](https://github.com/HZ-HBO-ICT)
+Dit project wordt begeleid door de opleiding ICT van Hogeschool Zeeland [HZ-HBO-ICT](https://github.com/HZ-HBO-ICT)
 
 
 
