@@ -5,6 +5,12 @@ In deze wiki kun je alle informatie vinden met betrekking tot het Project.
 ***
 ## Inleiding
 Bestanden die niet te vinden zijn en bestanden dubbel maken, dit zijn grote problemen bij de bestanden van Healthy Region. Het doel van dit project is dat wij dat gaan oplossen.
+De developers van dit project zijn:
+- Justin Saaman -
+- Kees Joziasse -
+- Luc van Westen - 
+- Robin van Langevelde - 
+
 
 
 ## Indeling
@@ -12,4 +18,4 @@ Onze wiki is gemakkelijk ingedeeld per onderdeel, zo hebben we een hele pagina g
  
 
 ## Het doel
-Het doel van ons project is het leven van de medewerkers die bij Healthy Region werken gemakkelijker maken.
+Het doel van ons project is het leven van de medewerkers die bij Healthy Region werken gemakkelijker maken. Dit doel gaan we bereiken door het maken van een filtersysteem voor de bestanden en projecten van de medewerkens van Healthy Region
