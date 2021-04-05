@@ -1,5 +1,5 @@
 # Elicitation plan
-![elicitation plan](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/Elicitatieplan%201.png, https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/Elicitatieplan%202.png)
+![elicitation plan](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/Elicitatieplan%201.png)
 # Risks elicitation plan
 ![risks elicitation plan](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/risico_plan.png)
 # Project interview
