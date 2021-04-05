@@ -1,3 +1,3 @@
 ## Requirements rapport
 ***
-![Requirements rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/documentsWiki/Requirements_report_team_4)
+![Requirements rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/documentsWiki/Requirements_report_team_4.pdf)
