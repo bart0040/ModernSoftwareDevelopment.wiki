@@ -8,7 +8,7 @@ Bestanden die niet te vinden zijn en bestanden dubbel maken, dit zijn grote prob
 
 
 ## Indeling
-Onze wiki is gemakkelijk ingedeeld per sprint, zo is er voor elke sprint een pagina met resultaten, daarnaast hebben we een pagina voor alle documenten onder elkaar.
+Onze wiki is gemakkelijk ingedeeld per onderdeel, zo hebben we een hele pagina gewijd aan het requirements rapport en hebben we een pagina voor alle documenten onder elkaar.
  
 
 ## Het doel
