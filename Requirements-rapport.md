@@ -19,3 +19,7 @@
 ![requirement rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/ReqReport%2017.png)
 ![requirement rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/ReqReport%2018.png)
 ![requirement rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/ReqReport%2019%2B.png)
+![requirement rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/ReqReport%2020.png)
+![requirement rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/ReqReport%2021.png)
+![requirement rapport](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/ReqReport%2022.png)
+
