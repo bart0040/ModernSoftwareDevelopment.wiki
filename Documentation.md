@@ -9,3 +9,5 @@
 ![wireflow](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/wireflow.png)
 # Business plan
 ![business plan](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/business_plan.JPG)
+# SOLL situation
+![soll situation](https://github.com/bart0040/ModernSoftwareDevelopment/blob/main/picturesWiki/SOLLSituatie.PNG)
